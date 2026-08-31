@@ -1,0 +1,6 @@
+{
+  "name": "UniMatch - Opportunity Intelligence Platform",
+  "description": "AI-Powered University Opportunity Intelligence Platform connecting student profiles with relevant internships, hackathons, scholarships, and research opportunities with explainable matching.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
